@@ -34,9 +34,12 @@ function lista(itens, termos = []) {
   let n = 0; const ul = h('ul', {class: 'lista'}), b = h('button', {type: 'button', onclick: () => { const p = ul.children.length; mais(); const a = ul.children[p]; if (a) { a.tabIndex = -1; a.focus({preventScroll: true}); } }}, 'Mostrar mais');
   const mais = () => { ul.append(...itens.slice(n, n += PASSO).map(x => item(x, termos))); b.hidden = n >= itens.length; }; mais(); return [ul, h('p', {}, b)];
 }
+// palavra do dia a dia → como a Câmara escreve
+const POPULAR = {creche: ['cmei', 'educacao infantil'], 'quebra-mola': ['lombada', 'redutor'], lombada: ['redutor de velocidade', 'redutores de velocidade'], postinho: ['ubs', 'unidade basica'], remedio: ['medicament'], luz: ['iluminacao', 'luminaria']};
 function filtrar(p) {
   const termos = sem(p.q || '').split(/\s+/).filter(t => t.length > 1);
-  return [D.itens.filter(x => termos.every(t => x.b.includes(t)) && (!p.tipo || x.g === +p.tipo - 1) && (!p.lugar || x.l.includes(p.lugar)) && (!p.assunto || x.o.includes(p.assunto)) && (!p.autor || x.a.some(a => String(a) === p.autor)) && (!p.sit || x.s === p.sit)), termos];
+  const acha = (x, t) => [t, ...(POPULAR[t.replace(/s$/, '')] || [])].some(k => x.b.includes(k));
+  return [D.itens.filter(x => termos.every(t => acha(x, t)) && (!p.tipo || x.g === +p.tipo - 1) && (!p.lugar || x.l.includes(p.lugar)) && (!p.assunto || x.o.includes(p.assunto)) && (!p.autor || x.a.some(a => String(a) === p.autor)) && (!p.sit || x.s === p.sit)), termos.flatMap(t => [t, ...(POPULAR[t.replace(/s$/, '')] || [])])];
 }
 
 // ---------- gastos e presença ----------
