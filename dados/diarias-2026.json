@@ -1,0 +1,407 @@
+{
+ "fonte": "https://pit.tce.pr.gov.br/Diarias/DiariaConsulta/DiariaBI",
+ "arquivo": "https://pit.tce.pr.gov.br/arquivos/ie_exp/diarias/diarias_municipais_2026_csv.zip",
+ "consulta": "2026-12-28",
+ "envio": "2026-12-14",
+ "total_camara": 102747,
+ "outros_vereadores": 0,
+ "registros_camara": 96,
+ "diarias": [
+  {
+   "emp": 60,
+   "v": 32,
+   "de": "2026-02-03",
+   "ate": "2026-02-06",
+   "valor": 1706,
+   "cidade": "Curitiba",
+   "motivo": "Curso “Fortalecendo o mandato parlamentar”"
+  },
+  {
+   "emp": 65,
+   "v": 23,
+   "de": "2026-02-10",
+   "ate": "2026-02-13",
+   "valor": 1706,
+   "cidade": "Curitiba",
+   "motivo": "Seminário “Reforma tributária e os impactos nos municípios”"
+  },
+  {
+   "emp": 66,
+   "v": 5,
+   "de": "2026-02-10",
+   "ate": "2026-02-13",
+   "valor": 1706,
+   "cidade": "Curitiba",
+   "motivo": "Seminário “Reforma tributária e os impactos nos municípios”"
+  },
+  {
+   "emp": 70,
+   "v": 27,
+   "de": "2026-02-23",
+   "ate": "2026-02-23",
+   "valor": 200,
+   "cidade": "Curitiba",
+   "motivo": "Visita ao gabinete de deputado estadual"
+  },
+  {
+   "emp": 74,
+   "v": 33,
+   "de": "2026-02-24",
+   "ate": "2026-02-27",
+   "valor": 1706,
+   "cidade": "Curitiba",
+   "motivo": "Curso “Novo cenário tributário: como fortalecer o planejamento do município”"
+  },
+  {
+   "emp": 125,
+   "v": 23,
+   "de": "2026-03-17",
+   "ate": "2026-03-20",
+   "valor": 1706,
+   "cidade": "Curitiba",
+   "motivo": "19º Congresso da União e Fortalecimento da Vereança"
+  },
+  {
+   "emp": 126,
+   "v": 33,
+   "de": "2026-03-17",
+   "ate": "2026-03-20",
+   "valor": 1706,
+   "cidade": "Curitiba",
+   "motivo": "19º Congresso da União e Fortalecimento da Vereança"
+  },
+  {
+   "emp": 127,
+   "v": 28,
+   "de": "2026-03-17",
+   "ate": "2026-03-20",
+   "valor": 1706,
+   "cidade": "Curitiba",
+   "motivo": "19º Congresso da União e Fortalecimento da Vereança"
+  },
+  {
+   "emp": 130,
+   "v": 29,
+   "de": "2026-03-17",
+   "ate": "2026-03-20",
+   "valor": 1706,
+   "cidade": "Curitiba",
+   "motivo": "19º Congresso da União e Fortalecimento da Vereança"
+  },
+  {
+   "emp": 132,
+   "v": 5,
+   "de": "2026-03-17",
+   "ate": "2026-03-20",
+   "valor": 1706,
+   "cidade": "Curitiba",
+   "motivo": "19º Congresso da União e Fortalecimento da Vereança"
+  },
+  {
+   "emp": 137,
+   "v": 31,
+   "de": "2026-03-25",
+   "ate": "2026-03-25",
+   "valor": 200,
+   "cidade": "Curitiba",
+   "motivo": "Smart City Expo Curitiba 2026"
+  },
+  {
+   "emp": 167,
+   "v": 28,
+   "de": "2026-04-07",
+   "ate": "2026-04-08",
+   "valor": 877,
+   "cidade": "Francisco Beltrão",
+   "motivo": "Oficinas do Tribunal de Contas sobre finanças e educação"
+  },
+  {
+   "emp": 168,
+   "v": 29,
+   "de": "2026-04-07",
+   "ate": "2026-04-08",
+   "valor": 877,
+   "cidade": "Francisco Beltrão",
+   "motivo": "Oficinas do Tribunal de Contas sobre finanças e educação"
+  },
+  {
+   "emp": 169,
+   "v": 33,
+   "de": "2026-04-07",
+   "ate": "2026-04-08",
+   "valor": 877,
+   "cidade": "Francisco Beltrão",
+   "motivo": "Oficinas do Tribunal de Contas sobre finanças e educação"
+  },
+  {
+   "emp": 170,
+   "v": 33,
+   "de": "2026-04-13",
+   "ate": "2026-04-13",
+   "valor": 200,
+   "cidade": "Curitiba",
+   "motivo": "Curso Prolegis: governança e desempenho nas câmaras municipais"
+  },
+  {
+   "emp": 177,
+   "v": 29,
+   "de": "2026-04-13",
+   "ate": "2026-04-13",
+   "valor": 200,
+   "cidade": "Curitiba",
+   "motivo": "Curso Prolegis: governança e desempenho nas câmaras municipais"
+  },
+  {
+   "emp": 180,
+   "v": 28,
+   "de": "2026-04-13",
+   "ate": "2026-04-13",
+   "valor": 200,
+   "cidade": "Curitiba",
+   "motivo": "Curso Prolegis: governança e desempenho nas câmaras municipais"
+  },
+  {
+   "emp": 183,
+   "v": 27,
+   "de": "2026-04-13",
+   "ate": "2026-04-13",
+   "valor": 200,
+   "cidade": "Curitiba",
+   "motivo": "Curso Prolegis: governança e desempenho nas câmaras municipais"
+  },
+  {
+   "emp": 186,
+   "v": 23,
+   "de": "2026-04-14",
+   "ate": "2026-04-17",
+   "valor": 2508,
+   "cidade": "Foz do Iguaçu",
+   "motivo": "1º Seminário de Organização e Funcionamento do Poder Legislativo"
+  },
+  {
+   "emp": 187,
+   "v": 5,
+   "de": "2026-04-14",
+   "ate": "2026-04-17",
+   "valor": 2508,
+   "cidade": "Foz do Iguaçu",
+   "motivo": "1º Seminário de Organização e Funcionamento do Poder Legislativo"
+  },
+  {
+   "emp": 188,
+   "v": 10,
+   "de": "2026-04-14",
+   "ate": "2026-04-17",
+   "valor": 2508,
+   "cidade": "Foz do Iguaçu",
+   "motivo": "1º Seminário de Organização e Funcionamento do Poder Legislativo"
+  },
+  {
+   "emp": 190,
+   "v": 27,
+   "de": "2026-04-15",
+   "ate": "2026-04-15",
+   "valor": 200,
+   "cidade": "Colombo",
+   "motivo": "Visita a estação compacta de tratamento de efluentes"
+  },
+  {
+   "emp": 225,
+   "v": 33,
+   "de": "2026-05-07",
+   "ate": "2026-05-07",
+   "valor": 200,
+   "cidade": "Curitiba",
+   "motivo": "Reunião com deputado estadual na Assembleia Legislativa"
+  },
+  {
+   "emp": 232,
+   "v": 32,
+   "de": "2026-05-19",
+   "ate": "2026-05-22",
+   "valor": 1706,
+   "cidade": "Curitiba",
+   "motivo": "Curso “Tribunais de contas e as suas competências e o julgamento de contas”"
+  },
+  {
+   "emp": 283,
+   "v": 5,
+   "de": "2026-06-16",
+   "ate": "2026-06-19",
+   "valor": 1706,
+   "cidade": "Curitiba",
+   "motivo": "5ª Marcha dos Legislativos Municipais Paranaenses"
+  },
+  {
+   "emp": 285,
+   "v": 23,
+   "de": "2026-06-16",
+   "ate": "2026-06-19",
+   "valor": 1706,
+   "cidade": "Curitiba",
+   "motivo": "5ª Marcha dos Legislativos Municipais Paranaenses"
+  },
+  {
+   "emp": 286,
+   "v": 32,
+   "de": "2026-06-16",
+   "ate": "2026-06-19",
+   "valor": 1706,
+   "cidade": "Curitiba",
+   "motivo": "5ª Marcha dos Legislativos Municipais Paranaenses"
+  },
+  {
+   "emp": 287,
+   "v": 10,
+   "de": "2026-06-16",
+   "ate": "2026-06-19",
+   "valor": 1706,
+   "cidade": "Curitiba",
+   "motivo": "5ª Marcha dos Legislativos Municipais Paranaenses"
+  },
+  {
+   "emp": 290,
+   "v": 33,
+   "de": "2026-06-25",
+   "ate": "2026-06-27",
+   "valor": 1504,
+   "cidade": "Toledo",
+   "motivo": "Visita técnica à Câmara Municipal"
+  },
+  {
+   "emp": 334,
+   "v": 23,
+   "de": "2026-07-07",
+   "ate": "2026-07-10",
+   "valor": 2508,
+   "cidade": "Foz do Iguaçu",
+   "motivo": "1º Seminário Internacional de Observação Eleitoral e Governança Pública"
+  },
+  {
+   "emp": 335,
+   "v": 5,
+   "de": "2026-07-07",
+   "ate": "2026-07-10",
+   "valor": 2508,
+   "cidade": "Foz do Iguaçu",
+   "motivo": "1º Seminário Internacional de Observação Eleitoral e Governança Pública"
+  },
+  {
+   "emp": 376,
+   "v": 23,
+   "de": "2026-08-11",
+   "ate": "2026-08-14",
+   "valor": 1706,
+   "cidade": "Curitiba",
+   "motivo": "Curso de capacitação “1º CBF” (nome cortado na fonte)"
+  },
+  {
+   "emp": 415,
+   "v": 33,
+   "de": "2026-09-08",
+   "ate": "2026-09-11",
+   "valor": 1706,
+   "cidade": "Curitiba",
+   "motivo": "Curso “Segurança digital no Legislativo” (nome cortado na fonte)"
+  },
+  {
+   "emp": 432,
+   "v": 32,
+   "de": "2026-09-22",
+   "ate": "2026-09-25",
+   "valor": 1706,
+   "cidade": "Curitiba",
+   "motivo": "Curso “Atualizações da Lei Orgânica e do Regimento Interno”"
+  },
+  {
+   "emp": 463,
+   "v": 23,
+   "de": "2026-10-06",
+   "ate": "2026-10-09",
+   "valor": 1706,
+   "cidade": "Curitiba",
+   "motivo": "2º Encontro Interestadual dos Legislativos Municipais"
+  },
+  {
+   "emp": 464,
+   "v": 33,
+   "de": "2026-10-06",
+   "ate": "2026-10-09",
+   "valor": 1706,
+   "cidade": "Curitiba",
+   "motivo": "2º Encontro Interestadual dos Legislativos Municipais"
+  },
+  {
+   "emp": 469,
+   "v": 10,
+   "de": "2026-10-06",
+   "ate": "2026-10-09",
+   "valor": 1706,
+   "cidade": "Curitiba",
+   "motivo": "2º Encontro Interestadual dos Legislativos Municipais"
+  },
+  {
+   "emp": 472,
+   "v": 5,
+   "de": "2026-10-06",
+   "ate": "2026-10-09",
+   "valor": 1706,
+   "cidade": "Curitiba",
+   "motivo": "2º Encontro Interestadual dos Legislativos Municipais"
+  },
+  {
+   "emp": 482,
+   "v": 28,
+   "de": "2026-10-20",
+   "ate": "2026-10-23",
+   "valor": 1706,
+   "cidade": "Curitiba",
+   "motivo": "Curso “O futuro das cidades” (nome cortado na fonte)"
+  },
+  {
+   "emp": 483,
+   "v": 32,
+   "de": "2026-10-20",
+   "ate": "2026-10-23",
+   "valor": 1706,
+   "cidade": "Curitiba",
+   "motivo": "Curso “Contratações públicas: planejamento e elaboração dos documentos”"
+  },
+  {
+   "emp": 518,
+   "v": 33,
+   "de": "2026-11-03",
+   "ate": "2026-11-06",
+   "valor": 2131,
+   "cidade": "Maringá",
+   "motivo": "Curso “Regras para emendas impositivas nas câmaras municipais”"
+  },
+  {
+   "emp": 527,
+   "v": 32,
+   "de": "2026-11-17",
+   "ate": "2026-11-20",
+   "valor": 1706,
+   "cidade": "Curitiba",
+   "motivo": "Curso “Licitações e contratações públicas nos municípios”"
+  },
+  {
+   "emp": 562,
+   "v": 23,
+   "de": "2026-12-01",
+   "ate": "2026-12-04",
+   "valor": 1706,
+   "cidade": "Curitiba",
+   "motivo": "20º Congresso da União e Fortalecimento da Vereança"
+  },
+  {
+   "emp": 564,
+   "v": 5,
+   "de": "2026-12-01",
+   "ate": "2026-12-04",
+   "valor": 1706,
+   "cidade": "Curitiba",
+   "motivo": "20º Congresso da União e Fortalecimento da Vereança"
+  }
+ ]
+}

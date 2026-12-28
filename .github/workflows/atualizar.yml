@@ -1,0 +1,55 @@
+name: Atualizar e publicar
+on:
+  schedule:
+    - cron: '17 8 * * *'   # 5h17 em Castro
+  workflow_dispatch:        # botão "Run workflow", para rodar na hora
+  push:
+    branches: [main]
+permissions: {contents: write, issues: write, pages: write, id-token: write}
+concurrency: {group: site, cancel-in-progress: false}
+jobs:
+  site:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    environment: {name: github-pages, url: '${{ steps.publicar.outputs.page_url }}'}
+    steps:
+      - uses: actions/checkout@v7
+      - name: Buscar os dados
+        id: dados
+        if: github.event_name != 'push'
+        run: |
+          set +e
+          python3 atualizar.py
+          codigo=$?
+          echo "codigo=$codigo" >> "$GITHUB_OUTPUT"
+          exit 0
+      - name: Guardar os dados novos
+        if: github.event_name != 'push' && steps.dados.outputs.codigo != '1'
+        run: |
+          git config user.name 'atualizacao-automatica'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add dados
+          git diff --cached --quiet || { git commit -m "Atualiza os dados"; git push; }
+      - name: Separar só o que é do site
+        run: |
+          mkdir -p publico/dados
+          cp -r index.html site.css site.js fontes fotos publico/
+          cp dados/dados.js publico/dados/
+      - uses: actions/configure-pages@v6
+      - uses: actions/upload-pages-artifact@v5
+        with: {path: publico}
+      - uses: actions/deploy-pages@v5
+        id: publicar
+      - name: Avisar se algo precisa de atenção
+        if: always() && github.event_name != 'push'
+        env: {GH_TOKEN: '${{ github.token }}', GH_REPO: '${{ github.repository }}'}
+        run: |
+          titulo='Atualização automática precisa de atenção'
+          n=$(gh issue list --state open --search "in:title \"$titulo\"" --json number --jq '.[0].number // empty')
+          if [ -s avisos.txt ]; then
+            if [ -z "$n" ]; then gh issue create --title "$titulo" --body-file avisos.txt
+            elif [ "$(gh issue view "$n" --json body --jq .body)" != "$(cat avisos.txt)" ]; then gh issue edit "$n" --body-file avisos.txt; gh issue comment "$n" --body 'Os avisos mudaram.'; fi
+          elif [ -n "$n" ] && [ -f avisos.txt ]; then gh issue close "$n" --comment 'Resolvido.'; fi
+      - name: Marcar como falha se não atualizou
+        if: steps.dados.outputs.codigo == '1'
+        run: exit 1

@@ -1,0 +1,6 @@
+dados/bruto-*.json
+dados/faltas-pendentes.json
+dados/.*.novo
+avisos.txt
+publico/
+__pycache__/
