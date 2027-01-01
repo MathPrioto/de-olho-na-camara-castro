@@ -1,7 +1,7 @@
 {
  "fonte": "https://pit.tce.pr.gov.br/Diarias/DiariaConsulta/DiariaBI",
  "arquivo": "https://pit.tce.pr.gov.br/arquivos/ie_exp/diarias/diarias_municipais_2026_csv.zip",
- "consulta": "2026-12-31",
+ "consulta": "2027-01-01",
  "envio": "2026-12-14",
  "total_camara": 102747,
  "outros_vereadores": 0,
